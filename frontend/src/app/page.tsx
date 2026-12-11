@@ -24,17 +24,17 @@ export default async function Home() {
 				<div className="col-span-7 md:order-1 md:px-1" >
 					{ /* Left Two Columns */ }
 					<div className="border-b-[1.5px] w-full border-[rgb(230,230,230)] mb-5 pr-3">
-						<ArticlePreviewImgRight z={1} thumbnailRatio="4/3" section="news" titleSize='4' imageRatio={30}/>
+						<ArticlePreviewImgRight z={1} thumbnailRatio="4/3" section="life" titleSize='4' imageRatio={30}/>
 					</div>
 					
 					<div className="grid grid-cols-7 sm:grid-cols-4 divide-x-[1.5px] gap-4">
 						<div className="col-span-4 md:px-0 md:order-1">
 							{ /* Left Column */ }
 							<div className="flex flex-col pr-3">
-								<ArticlePreviewImgRight z={2} thumbnailRatio="4/3" section="news" titleSize='2'/>
-								<ArticlePreviewImgRight z={1} thumbnailRatio="4/3" section="life" titleSize='2'/>
-								<ArticlePreviewImgRight z={3} thumbnailRatio="4/3" section="news" titleSize='2'/>
-								<ArticlePreviewImgRight z={2} thumbnailRatio='4/3' section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={2} thumbnailRatio="4/3" section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={3} thumbnailRatio="4/3" section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={4} thumbnailRatio="4/3" section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={5} thumbnailRatio='4/3' section="life" titleSize='2'/>
 
 							</div>
 						</div>
@@ -42,9 +42,8 @@ export default async function Home() {
 							{ /* Middle Column */ }
 
 							<div className="flex flex-col">
-								<ArticlePreview z={1} section="humor" thumbnailRatio='16/9'/>
-								<ArticlePreview z={2} section="humor" thumbnailRatio='16/9'/>
-								<ArticlePreview z={1} section="sports" thumbnailRatio='16/9'/>
+								<ArticlePreview z={6} section="life" thumbnailRatio='16/9'/>
+								<ArticlePreview z={7} section="life" thumbnailRatio='16/9'/>
 							</div>
 						</div>	
 					</div>
@@ -55,9 +54,9 @@ export default async function Home() {
 						<div className="col-span-4 md:px-0 md:order-1">
 							{ /* Left Column */ }
 							<div className="flex flex-col">
-								<ArticlePreviewImgRight z={3} thumbnailRatio="4/3" section="life" titleSize='2'/>
-								<ArticlePreviewImgRight z={4} thumbnailRatio="4/3" section="news" titleSize='2'/>
-								<ArticlePreviewImgRight z={4} thumbnailRatio="4/3" section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={8} thumbnailRatio="4/3" section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={9} thumbnailRatio="4/3" section="life" titleSize='2'/>
+								<ArticlePreviewImgRight z={10} thumbnailRatio="4/3" section="life" titleSize='2'/>
 								{ /* Design Suggestions Request */ } 
 								<SuggestionsBox />
 
@@ -66,9 +65,8 @@ export default async function Home() {
 						<div className="col-span-3 md:order-2 pl-4 sm:hidden">
 							{ /* Middle Column */ }
 							<div className="flex flex-col md:pl-0 md:gap-6">
-								<ArticlePreview z={5} section="news" thumbnailRatio='16/9'/>
-								<ArticlePreview z={3} section="sports" thumbnailRatio='16/9'/>	
-								<ArticlePreview z={3} section="humor" thumbnailRatio='16/9'/>
+								<ArticlePreview z={11} section="life" thumbnailRatio='16/9'/>
+								<ArticlePreview z={12} section="life" thumbnailRatio='16/9'/>	
 							</div>
 						</div>	
 					</div>
